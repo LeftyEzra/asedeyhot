@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>As E Dey Hot Foods</title>
+  <title>As E Dey Hot Foods — Port Harcourt</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Oswald (bold condensed display) + Inter (clean sans-serif) -->
@@ -86,7 +86,6 @@
       <!-- Brand Wordmark -->
       <a href="#top" class="flex items-center gap-3 group">
         <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-terracotta text-cream shadow-lg shadow-terracotta/25">
-          <!-- Minimal flame/leaf emblem -->
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 2c.5 3.5-1.5 5.5-1.5 8a3.5 3.5 0 0 0 7 0c0-1.5-.8-2.8-1.5-3.8 2.5 1.5 4 4.3 4 7.3A8 8 0 1 1 4 13.5C4 9.5 7.5 6 12 2z" />
           </svg>
@@ -106,6 +105,7 @@
         <a href="#menu" class="transition hover:text-terracotta">Menu</a>
         <a href="#combo" class="transition hover:text-palmgold">Combo</a>
         <a href="#gallery" class="transition hover:text-terracotta">Gallery</a>
+        <a href="#catering" class="transition hover:text-palmgold">Party Trays</a>
         <button type="button" onclick="openCart()" class="transition hover:text-terracotta">Order</button>
       </nav>
 
@@ -136,7 +136,6 @@
     <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12 lg:px-8 lg:py-28">
       <!-- Left Editorial Copy -->
       <div class="lg:col-span-7">
-        <!-- Status Pill -->
         <div class="mb-6 inline-flex items-center gap-2.5 rounded-full border border-eweLight/60 bg-ewe/35 px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-cream">
           <span class="h-2 w-2 animate-pulse rounded-full bg-palmgold"></span>
           Launching Feb 2027 &bull; 3:00 PM Daily
@@ -164,10 +163,10 @@
             </svg>
           </a>
           <a
-            href="#gallery"
+            href="#catering"
             class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-surface/80 px-7 py-4 text-sm font-bold uppercase tracking-wider text-cream transition hover:border-palmgold hover:text-palmgold active:scale-[0.98]"
           >
-            See Kitchen Gallery
+            Party Catering Trays
           </a>
         </div>
 
@@ -188,16 +187,14 @@
         </div>
       </div>
 
-      <!-- Right Athletic Street-Luxe Visual Card (Full-Bleed Background Image) -->
+      <!-- Right Athletic Street-Luxe Visual Card -->
       <div class="lg:col-span-5">
-        <div class="relative overflow-hidden rounded-2xl border border-white/15 bg-charcoal shadow-2xl">
-          <!-- Full-bleed background food photograph -->
+        <div class="group relative overflow-hidden rounded-2xl border border-white/15 bg-charcoal shadow-2xl">
           <img
             src="fishmoinmoinegg.webp"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Moin-Moin with fish and egg wrapped in ewe eran"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
-          <!-- Rich dark gradient overlay for crisp cream/gold readability -->
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-obsidian/25"></div>
           <div class="absolute inset-x-0 bottom-0 p-6 sm:p-8">
             <span class="inline-flex items-center rounded-md bg-terracotta px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-cream shadow">
@@ -228,7 +225,7 @@
     </div>
   </section>
 
-  <!-- ==================== 3. SIGNATURE MENU SECTION (WITH FOOD PHOTOS) ==================== -->
+  <!-- ==================== 3. SIGNATURE MENU SECTION ==================== -->
   <section id="menu" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
     <div class="mb-12 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div>
@@ -243,12 +240,12 @@
     </div>
 
     <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
-      <!-- Item 1: Moin-Moin + Fish -->
+      <!-- Item 1 -->
       <article class="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-surface transition hover:border-terracotta/60">
         <div class="relative h-48 w-full overflow-hidden bg-charcoal">
           <img
             src="moinmoin.webp"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Moin-Moin with fish wrapped in ewe eran"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <span class="absolute left-3 top-3 rounded-md bg-ewe/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-cream backdrop-blur-sm">
@@ -260,9 +257,7 @@
         </div>
         <div class="flex flex-1 flex-col justify-between p-5">
           <div>
-            <h3 class="font-display text-2xl font-bold uppercase text-cream">
-              Moin-Moin + Fish
-            </h3>
+            <h3 class="font-display text-2xl font-bold uppercase text-cream">Moin-Moin + Fish</h3>
             <p class="mt-2 text-sm leading-relaxed text-muted">
               Rich peeled-bean pudding steamed inside fresh <em class="text-cream/85">ewe eran</em> leaves with generous chunks of Titus fish.
             </p>
@@ -280,12 +275,12 @@
         </div>
       </article>
 
-      <!-- Item 2: Moin-Moin + Fish + Egg -->
+      <!-- Item 2 -->
       <article class="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-surface transition hover:border-terracotta/60">
         <div class="relative h-48 w-full overflow-hidden bg-charcoal">
           <img
             src="asedeyhotmoinmoin.jpg"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Moin-Moin with fish and boiled egg wrapped in ewe eran"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <span class="absolute left-3 top-3 rounded-md bg-ewe/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-cream backdrop-blur-sm">
@@ -297,9 +292,7 @@
         </div>
         <div class="flex flex-1 flex-col justify-between p-5">
           <div>
-            <h3 class="font-display text-2xl font-bold uppercase text-cream">
-              Moin-Moin + Fish + Egg
-            </h3>
+            <h3 class="font-display text-2xl font-bold uppercase text-cream">Moin-Moin + Fish + Egg</h3>
             <p class="mt-2 text-sm leading-relaxed text-muted">
               Our flagship double-protein wrap: spiced beans, Titus fish, and a full boiled egg sealed in aromatic <em class="text-cream/85">ewe eran</em>.
             </p>
@@ -317,12 +310,12 @@
         </div>
       </article>
 
-      <!-- Item 3: Chilled Tigernut & Banana Smoothie -->
+      <!-- Item 3 -->
       <article class="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-surface transition hover:border-palmgold/60">
         <div class="relative h-48 w-full overflow-hidden bg-charcoal">
           <img
             src="nutnut.webp"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Chilled 500ml tigernut and banana smoothie bottle"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <span class="absolute left-3 top-3 rounded-md bg-palmgold px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-obsidian">
@@ -334,9 +327,7 @@
         </div>
         <div class="flex flex-1 flex-col justify-between p-5">
           <div>
-            <h3 class="font-display text-2xl font-bold uppercase text-cream">
-              Tigernut &amp; Banana Smoothie
-            </h3>
+            <h3 class="font-display text-2xl font-bold uppercase text-cream">Tigernut &amp; Banana Smoothie</h3>
             <p class="mt-2 text-sm leading-relaxed text-muted">
               Smooth, grit-free tigernut milk blended cold with ripe bananas, dates, and ginger. Hard-chilled to stay fresh in PH heat.
             </p>
@@ -354,7 +345,7 @@
         </div>
       </article>
 
-      <!-- Item 4: The Power Combo (Highlighted Best Value) -->
+      <!-- Item 4 -->
       <article id="combo" class="group relative flex flex-col overflow-hidden rounded-2xl border-2 border-palmgold bg-gradient-to-b from-ewe/40 to-surface shadow-xl shadow-palmgold/10">
         <div class="absolute right-3 top-3 z-10 rounded-full bg-palmgold px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.12em] text-obsidian shadow">
           Save ₦300
@@ -362,7 +353,7 @@
         <div class="relative h-48 w-full overflow-hidden bg-charcoal">
           <img
             src="fish-nut-ewe-eran.jpeg"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="The Power Combo: ewe eran moin-moin and chilled tigernut smoothie"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <span class="absolute left-3 top-3 rounded-md bg-terracotta px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-cream">
@@ -371,9 +362,7 @@
         </div>
         <div class="flex flex-1 flex-col justify-between p-5">
           <div>
-            <h3 class="font-display text-2xl font-bold uppercase text-cream">
-              The Power Combo
-            </h3>
+            <h3 class="font-display text-2xl font-bold uppercase text-cream">The Power Combo</h3>
             <p class="mt-2 text-sm leading-relaxed text-cream/85">
               One Fish &amp; Egg <em class="text-cream">ewe eran</em> moin-moin wrap paired with a hard-chilled 500ml Tigernut &amp; Banana Smoothie.
             </p>
@@ -396,11 +385,10 @@
     </div>
   </section>
 
-  <!-- ==================== 4. WHY IT HITS DIFFERENT (3-COLUMN STRIP) ==================== -->
+  <!-- ==================== 4. WHY IT HITS DIFFERENT ==================== -->
   <section class="border-y border-white/10 bg-charcoal">
     <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
-        <!-- Pillar 1 -->
         <div class="flex items-start gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-ewe text-palmgold">
             <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -416,7 +404,6 @@
           </div>
         </div>
 
-        <!-- Pillar 2 -->
         <div class="flex items-start gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-terracotta/20 text-terracotta">
             <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -437,7 +424,6 @@
           </div>
         </div>
 
-        <!-- Pillar 3 -->
         <div class="flex items-start gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-palmgold/15 text-palmgold">
             <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -455,7 +441,7 @@
     </div>
   </section>
 
-  <!-- ==================== 5. FOOD & KITCHEN GALLERY / HOW WE PREPARE IT ==================== -->
+  <!-- ==================== 5. FOOD & KITCHEN GALLERY ==================== -->
   <section id="gallery" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
     <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
       <div>
@@ -469,14 +455,12 @@
       </p>
     </div>
 
-    <!-- 3-Card Process Gallery -->
     <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
-      <!-- Card 1: Ewe Eran Leaf-Wrapping -->
       <div class="group overflow-hidden rounded-2xl border border-white/10 bg-surface">
         <div class="relative h-60 w-full overflow-hidden">
           <img
             src="asedeyhotmoinmoin.jpg"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Freshly folded ewe eran leaves ready for moin-moin steaming"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
@@ -490,12 +474,11 @@
         </div>
       </div>
 
-      <!-- Card 2: Steaming Hot Batches -->
       <div class="group overflow-hidden rounded-2xl border border-white/10 bg-surface">
         <div class="relative h-60 w-full overflow-hidden">
           <img
             src="fish-nut-ewe-eran.jpeg"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Steaming moin-moin parcels paired with a chilled smoothie bottle"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
@@ -509,12 +492,11 @@
         </div>
       </div>
 
-      <!-- Card 3: Chilled Tigernut & Banana Smoothies -->
       <div class="group overflow-hidden rounded-2xl border border-white/10 bg-surface">
         <div class="relative h-60 w-full overflow-hidden">
-         <img
+          <img
             src="nuttiger.webp"
-            alt="Moin-Moin + Fish + Egg wrapped in ewe eran"
+            alt="Roasted tigernuts and bananas prepared for cold-blended smoothies"
             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
@@ -528,28 +510,164 @@
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Bulk & Event Pre-Order Banner -->
-    <div class="mt-8 flex flex-col items-start justify-between gap-6 rounded-2xl border border-palmgold/30 bg-gradient-to-r from-ewe/40 via-charcoal to-surface p-6 sm:p-8 md:flex-row md:items-center">
-      <div>
-        <span class="inline-block rounded bg-palmgold/20 px-2.5 py-1 text-[11px] font-bold uppercase tracking-widest text-palmgold">
-          Bulk &amp; Event Pre-Orders
-        </span>
-        <h3 class="mt-2 font-display text-2xl font-bold uppercase text-cream sm:text-3xl">
-          Feeding an Office, Party, or Family Gathering in PH?
-        </h3>
-        <p class="mt-1.5 max-w-2xl text-sm text-cream/80">
-          Pre-order trays of <em class="text-cream">ewe eran</em> moin-moin and crates of chilled tigernut &amp; banana smoothies at least 24 hours ahead. Available for corporate meetings, birthdays, church events, campus hangouts, and home dinners.
-        </p>
+  <!-- ==================== 5B. PARTY CATERING & STANDARD PARTY TRAYS ==================== -->
+  <section id="catering" class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 sm:pb-24 lg:px-8">
+    <div class="overflow-hidden rounded-3xl border border-palmgold/40 bg-surface shadow-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- Photo Slot (swap party-spread.webp once uploaded) -->
+        <div class="relative min-h-72 bg-charcoal lg:col-span-5">
+          <img
+            src="party-spread.webp"
+            alt="Party moin-moin, jollof rice, fried rice, and amala catering spread"
+            class="h-full w-full object-cover"
+            onerror="this.src='moinmoin.webp'"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+          <span class="absolute left-4 top-4 rounded-md bg-terracotta px-3 py-1 text-xs font-bold uppercase tracking-wider text-cream">
+            Pre-Order Trays
+          </span>
+          <span class="absolute bottom-4 left-4 right-4 font-display text-lg font-bold uppercase tracking-wider text-palmgold">
+            Party Moin-Moin &bull; Jollof &bull; Fried &bull; Amala
+          </span>
+        </div>
+
+        <!-- Party Catering Options -->
+        <div class="flex flex-col justify-between p-6 sm:p-10 lg:col-span-7">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-palmgold">
+              Port Harcourt Events &amp; Bulk Orders
+            </p>
+            <h2 class="mt-2 font-display text-3xl font-bold uppercase text-cream sm:text-4xl">
+              Need Standard Party Food for Your Event?
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-cream/80 sm:text-base">
+              Book bulk trays for birthdays, weddings, church gatherings, office lunches, and watch parties. Add your preferred trays to the cart and lock in headcount &amp; pricing on WhatsApp.
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="overflow-hidden rounded-2xl border border-white/10 bg-obsidian/70">
+                <div class="h-32 w-full overflow-hidden bg-charcoal">
+                  <img
+                    src="party-moinmoin.jpg"
+                    alt="Party moin-moin parcels in ewe eran leaves and foil trays"
+                    class="h-full w-full object-cover"
+                    onerror="this.src='moinmoin.webp'"
+                  />
+                </div>
+                <div class="p-4">
+                  <p class="text-xs font-bold uppercase tracking-wider text-palmgold">Party Moin-Moin</p>
+                  <p class="mt-1 font-display text-xl font-bold text-cream">Ewe Eran / Foil Trays</p>
+                  <p class="mt-1 text-xs text-muted">Custom quote by guest count</p>
+                  <button
+                    type="button"
+                    onclick="addToCart('party-moinmoin')"
+                    class="mt-3 w-full rounded-xl border border-white/15 bg-charcoal px-3 py-2 text-xs font-bold uppercase tracking-wider text-cream transition hover:border-palmgold"
+                  >
+                    Request Tray
+                  </button>
+                </div>
+              </div>
+
+              <div class="overflow-hidden rounded-2xl border border-white/10 bg-obsidian/70">
+                <div class="h-32 w-full overflow-hidden bg-charcoal">
+                  <img
+                    src="party-jollof.jpg"
+                    alt="Smoky Nigerian party jollof rice in a dark catering tray"
+                    class="h-full w-full object-cover"
+                    onerror="this.src='moinmoin.webp'"
+                  />
+                </div>
+                <div class="p-4">
+                  <p class="text-xs font-bold uppercase tracking-wider text-terracotta">Party Jollof Rice</p>
+                  <p class="mt-1 font-display text-xl font-bold text-cream">Smoky Firewood Style</p>
+                  <p class="mt-1 text-xs text-muted">Custom quote by tray size</p>
+                  <button
+                    type="button"
+                    onclick="addToCart('party-jollof')"
+                    class="mt-3 w-full rounded-xl border border-white/15 bg-charcoal px-3 py-2 text-xs font-bold uppercase tracking-wider text-cream transition hover:border-terracotta"
+                  >
+                    Request Tray
+                  </button>
+                </div>
+              </div>
+
+              <div class="overflow-hidden rounded-2xl border border-white/10 bg-obsidian/70">
+                <div class="h-32 w-full overflow-hidden bg-charcoal">
+                  <img
+                    src="party-fried.jpg"
+                    alt="Golden Nigerian party fried rice with shrimp and vegetables in a catering tray"
+                    class="h-full w-full object-cover"
+                    onerror="this.src='moinmoin.webp'"
+                  />
+                </div>
+                <div class="p-4">
+                  <p class="text-xs font-bold uppercase tracking-wider text-palmgold">Party Fried Rice</p>
+                  <p class="mt-1 font-display text-xl font-bold text-cream">Veg, Liver &amp; Shrimp</p>
+                  <p class="mt-1 text-xs text-muted">Custom quote by tray size</p>
+                  <button
+                    type="button"
+                    onclick="addToCart('party-fried')"
+                    class="mt-3 w-full rounded-xl border border-white/15 bg-charcoal px-3 py-2 text-xs font-bold uppercase tracking-wider text-cream transition hover:border-palmgold"
+                  >
+                    Request Tray
+                  </button>
+                </div>
+              </div>
+
+              <div class="overflow-hidden rounded-2xl border border-white/10 bg-obsidian/70">
+                <div class="h-32 w-full overflow-hidden bg-charcoal">
+                  <img
+                    src="party-amala.jpg"
+                    alt="Nigerian amala served with ewedu, gbegiri, and assorted meat"
+                    class="h-full w-full object-cover"
+                    onerror="this.src='moinmoin.webp'"
+                  />
+                </div>
+                <div class="p-4">
+                  <p class="text-xs font-bold uppercase tracking-wider text-eweLight">Party Amala</p>
+                  <p class="mt-1 font-display text-xl font-bold text-cream">Ewedu, Gbegiri &amp; Assorted</p>
+                  <p class="mt-1 text-xs text-muted">Custom quote by pot/tray</p>
+                  <button
+                    type="button"
+                    onclick="addToCart('party-amala')"
+                    class="mt-3 w-full rounded-xl border border-white/15 bg-charcoal px-3 py-2 text-xs font-bold uppercase tracking-wider text-cream transition hover:border-eweLight"
+                  >
+                    Request Tray
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex flex-col items-start justify-between gap-3 rounded-2xl border border-palmgold/50 bg-ewe/25 p-4 sm:flex-row sm:items-center">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-palmgold">Complete Event Spread</p>
+                <p class="font-display text-xl font-bold uppercase text-cream">Jollof + Fried + Moin-Moin + Amala</p>
+              </div>
+              <button
+                type="button"
+                onclick="addToCart('party-trio')"
+                class="w-full shrink-0 rounded-xl bg-palmgold px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-obsidian transition hover:bg-[#e5b84b] sm:w-auto"
+              >
+                Add Event Spread
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 text-xs text-cream/75">
+            <span>123, Somewhere On Earth, &amp; World.</span>
+            <a
+              href="https://wa.me/2348125363010?text=Hello%20As%20E%20Dey%20Hot%20Foods!%20I%20would%20like%20to%20inquire%20about%20a%20party%20catering%20tray%20(Moin-Moin%2C%20Jollof%2C%20Fried%2C%20or%20Amala)%20in%20Port%20Harcourt."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-palmgold underline underline-offset-4"
+            >
+              Direct Catering Chat
+            </a>
+          </div>
+        </div>
       </div>
-      <a
-        href="https://wa.me/2348125363010?text=Hello%20As%20E%20Dey%20Hot%20Foods!%20I%20would%20like%20to%20inquire%20about%20a%20bulk%20or%20event%20pre-order%20in%20Port%20Harcourt."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-palmgold px-6 py-4 text-xs font-extrabold uppercase tracking-wider text-obsidian shadow-lg transition hover:bg-[#e5b84b] active:scale-95"
-      >
-        Book Bulk Pre-Order
-      </a>
     </div>
   </section>
 
@@ -561,19 +679,19 @@
           AS E DEY <span class="text-terracotta">HOT</span> FOODS
         </span>
         <p class="mt-2 max-w-sm text-sm text-muted">
-          Hot protein. Ice-cold fuel. Authentic <em class="text-cream/80">ewe eran</em> moin-moin and tigernut-banana smoothies.
+          Hot protein. Ice-cold fuel. Authentic <em class="text-cream/80">ewe eran</em> moin-moin, party trays, and tigernut-banana smoothies in Port Harcourt.
         </p>
       </div>
 
       <div class="flex flex-col gap-2 text-sm text-cream/85 sm:text-right">
-        <p><span class="text-palmgold font-semibold">Hours:</span> Daily</p>
+        <p><span class="text-palmgold font-semibold">Hours:</span> Daily, 3:00 PM &ndash; Sell-Out (Launching Feb 2027)</p>
         <p>
           <span class="text-palmgold font-semibold">Phone / WhatsApp:</span>
           <a href="tel:+2348125363010" class="underline decoration-white/25 underline-offset-4 hover:text-terracotta">+234 812 536 3010</a>
         </p>
         <p>
           <span class="text-palmgold font-semibold">Email:</span>
-          <a href="mailto:asedeyhot@gmail.com" class="underline decoration-white/25 underline-offset-4 hover:text-terracotta">solomonezrababalefty25@gmail.com</a>
+          <a href="mailto:solomonezrababalefty25@gmail.com" class="underline decoration-white/25 underline-offset-4 hover:text-terracotta">solomonezrababalefty25@gmail.com</a>
         </p>
       </div>
     </div>
@@ -590,7 +708,6 @@
     class="fixed right-0 top-0 z-50 flex h-full w-full max-w-md translate-x-full flex-col border-l border-white/10 bg-charcoal shadow-2xl"
     aria-label="Order Cart Drawer"
   >
-    <!-- Drawer Header -->
     <div class="flex items-center justify-between border-b border-white/10 px-6 py-5">
       <div>
         <h2 class="font-display text-2xl font-bold uppercase text-cream">Your Order</h2>
@@ -609,16 +726,12 @@
       </button>
     </div>
 
-    <!-- Drawer Items -->
-    <div id="cartItemsContainer" class="flex-1 space-y-4 overflow-y-auto px-6 py-5">
-      <!-- Dynamically rendered by JS -->
-    </div>
+    <div id="cartItemsContainer" class="flex-1 space-y-4 overflow-y-auto px-6 py-5"></div>
 
-    <!-- Drawer Footer -->
     <div class="border-t border-white/10 bg-obsidian px-6 py-5">
       <div class="mb-4">
         <label for="zoneSelect" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-palmgold">
-          Your Port Harcourt Delivery / Pickup Area
+          Your  Delivery / Pickup Area
         </label>
         <input
           id="zoneSelect"
@@ -656,40 +769,67 @@
 
   <!-- ==================== JAVASCRIPT ==================== -->
   <script>
-    // Menu catalog
     const MENU_ITEMS = {
       'moin-fish': {
         id: 'moin-fish',
         name: 'Moin-Moin + Fish (Ewe Eran)',
-        price: 500
+        price: 2000
       },
       'moin-fish-egg': {
         id: 'moin-fish-egg',
         name: 'Moin-Moin + Fish + Egg (Ewe Eran)',
-        price: 1000
+        price: 2500
       },
       'smoothie-500': {
         id: 'smoothie-500',
         name: 'Chilled Tigernut & Banana Smoothie (500ml)',
-        price: 1500
+        price: 1800
       },
       'power-combo': {
         id: 'power-combo',
         name: 'The Power Combo (Fish & Egg + 500ml Smoothie)',
-        price: 3000
+        price: 4000
+      },
+      'party-moinmoin': {
+        id: 'party-moinmoin',
+        name: 'Party Moin-Moin Tray (Quote)',
+        price: null,
+        isCatering: true
+      },
+      'party-jollof': {
+        id: 'party-jollof',
+        name: 'Party Jollof Rice Tray (Quote)',
+        price: null,
+        isCatering: true
+      },
+      'party-fried': {
+        id: 'party-fried',
+        name: 'Party Fried Rice Tray (Quote)',
+        price: null,
+        isCatering: true
+      },
+      'party-amala': {
+        id: 'party-amala',
+        name: 'Party Amala + Ewedu/Gbegiri Tray (Quote)',
+        price: null,
+        isCatering: true
+      },
+      'party-trio': {
+        id: 'party-trio',
+        name: 'Event Spread: Jollof + Fried + Moin-Moin + Amala',
+        price: null,
+        isCatering: true
       }
     };
 
-    const WHATSAPP_NUMBER = '+2348125363010';
+    const WHATSAPP_NUMBER = '2348125363010';
     let cart = {};
     let toastTimer = null;
 
-    // Format currency in Naira
     function formatNaira(amount) {
       return '₦' + Number(amount).toLocaleString('en-NG');
     }
 
-    // Add item to cart
     function addToCart(itemId) {
       if (!MENU_ITEMS[itemId]) return;
       cart[itemId] = (cart[itemId] || 0) + 1;
@@ -697,7 +837,6 @@
       showToast(`${MENU_ITEMS[itemId].name} added`);
     }
 
-    // Change item quantity
     function updateQty(itemId, delta) {
       if (!cart[itemId]) return;
       cart[itemId] += delta;
@@ -707,7 +846,6 @@
       renderCart();
     }
 
-    // Render cart drawer & badge
     function renderCart() {
       const container = document.getElementById('cartItemsContainer');
       const badge = document.getElementById('cartCountBadge');
@@ -716,6 +854,7 @@
       const keys = Object.keys(cart);
       let totalItems = 0;
       let subtotal = 0;
+      let hasQuoteItems = false;
 
       if (keys.length === 0) {
         container.innerHTML = `
@@ -727,7 +866,7 @@
               </svg>
             </div>
             <p class="font-display text-xl uppercase text-cream">Your cart is empty</p>
-            <p class="mt-1 text-xs text-muted">Add hot moin-moin or a chilled smoothie from the menu.</p>
+            <p class="mt-1 text-xs text-muted">Add hot moin-moin, a chilled smoothie, or a party tray.</p>
           </div>
         `;
       } else {
@@ -735,13 +874,20 @@
           const item = MENU_ITEMS[id];
           const qty = cart[id];
           totalItems += qty;
-          subtotal += item.price * qty;
+
+          let priceLabel = 'Quote on WhatsApp';
+          if (typeof item.price === 'number') {
+            subtotal += item.price * qty;
+            priceLabel = `${formatNaira(item.price)} each`;
+          } else {
+            hasQuoteItems = true;
+          }
 
           return `
             <div class="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-surface p-4">
               <div class="min-w-0 flex-1">
                 <h4 class="truncate text-sm font-bold text-cream">${item.name}</h4>
-                <p class="mt-0.5 text-xs font-semibold text-palmgold">${formatNaira(item.price)} each</p>
+                <p class="mt-0.5 text-xs font-semibold text-palmgold">${priceLabel}</p>
               </div>
               <div class="flex items-center gap-2">
                 <button
@@ -764,10 +910,13 @@
       }
 
       badge.textContent = totalItems;
-      subtotalEl.textContent = formatNaira(subtotal);
+      subtotalEl.textContent = hasQuoteItems && subtotal === 0
+        ? 'Quote'
+        : hasQuoteItems
+          ? `${formatNaira(subtotal)} + Quote`
+          : formatNaira(subtotal);
     }
 
-    // Drawer open/close
     function openCart() {
       const drawer = document.getElementById('cartDrawer');
       const overlay = document.getElementById('cartOverlay');
@@ -782,7 +931,6 @@
       overlay.classList.add('pointer-events-none', 'opacity-0');
     }
 
-    // Send order via WhatsApp
     function sendWhatsAppOrder() {
       const keys = Object.keys(cart);
       if (keys.length === 0) {
@@ -792,30 +940,41 @@
 
       const zone = document.getElementById('zoneSelect').value.trim() || 'Port Harcourt (to confirm via WhatsApp)';
       let subtotal = 0;
+      let hasCatering = false;
+
       const lines = keys.map((id) => {
         const item = MENU_ITEMS[id];
         const qty = cart[id];
-        const lineTotal = item.price * qty;
-        subtotal += lineTotal;
-        return `• ${qty}x ${item.name} — ${formatNaira(lineTotal)}`;
+        if (typeof item.price === 'number') {
+          const lineTotal = item.price * qty;
+          subtotal += lineTotal;
+          return `• ${qty}x ${item.name} — ${formatNaira(lineTotal)}`;
+        }
+        hasCatering = true;
+        return `• ${qty}x ${item.name} — Custom Quote`;
       });
 
-      const message = [
-        'Hello As E Dey Hot Foods! 🔥',
+      const messageParts = [
+        'Hello As E Dey Hot Foods!',
         'I would like to place an order:',
         '',
         ...lines,
         '',
-        `Subtotal: ${formatNaira(subtotal)}`,
+        hasCatering
+          ? `Known Subtotal: ${formatNaira(subtotal)} (plus custom party tray quote)`
+          : `Subtotal: ${formatNaira(subtotal)}`,
         `Preferred Zone: ${zone}`,
         'Delivery/Pickup Window: 3:00 PM Daily Batch'
-      ].join('\n');
+      ];
 
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      if (hasCatering) {
+        messageParts.push('Event Details (Date / Guest Count): To confirm');
+      }
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(messageParts.join('\n'))}`;
       window.open(url, '_blank', 'noopener,noreferrer');
     }
 
-    // Toast notification helper
     function showToast(text) {
       const toast = document.getElementById('toast');
       toast.textContent = text;
@@ -826,7 +985,6 @@
       }, 2200);
     }
 
-    // Initial render
     renderCart();
   </script>
 </body>
